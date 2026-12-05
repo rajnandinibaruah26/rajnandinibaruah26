@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18131a,55:831843,100:f472b6&height=210&section=header&text=Rajnandini%20Baruah&fontSize=46&fontColor=fff1f2&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%E2%80%A2%20AI%20%26%20Software%20Development&descAlignY=60&descSize=15" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18131a,55:831843,100:f472b6&height=210&section=header&text=Rajnandini%20Baruah&fontSize=46&fontColor=fff1f2&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20-%20AI%20and%20Software%20Development&descAlignY=60&descSize=15" alt="Header Banner" />
 </p>
 
 <p align="center">
