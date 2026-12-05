@@ -1,63 +1,35 @@
 
-<!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38bdae,100:70a5fd&height=200&section=header&text=Rajnandini%20Baruah&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18131a,55:831843,100:f472b6&height=210&section=header&text=Rajnandini%20Baruah&fontSize=46&fontColor=fff1f2&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%E2%80%A2%20AI%20%26%20Software%20Development&descAlignY=60&descSize=15" alt="Header Banner" />
 </p>
 
-<!-- Animated Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=620&lines=AI+%26+Machine+Learning+Enthusiast;Deep+Learning+%26+Computer+Vision;Exploring+Explainable+AI+%26+NLP;Building+Software+%26+AI+Systems;DSA+%26+Problem+Solving" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=F472B6&center=true&vCenter=true&width=620&lines=Building+Clean+Web+Apps+%26+Python+Tools;Exploring+AI%2C+DSA+%26+Software+Engineering;Turning+Ideas+into+Thoughtful+Projects" alt="Typing SVG" />
 </p>
 
-<!-- Social Links -->
 <p align="center">
   <a href="https://www.linkedin.com/in/rajnandini-baruah">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=flat-square&logo=linkedin&logoColor=70a5fd" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1f1722?style=flat-square&logo=linkedin&logoColor=f472b6" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/rajnandinib2/">
-    <img src="https://img.shields.io/badge/LeetCode-1a1b27?style=flat-square&logo=leetcode&logoColor=38bdae" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-1f1722?style=flat-square&logo=leetcode&logoColor=f9a8d4" alt="LeetCode" />
   </a>
   <a href="mailto:rajnandinibaruah26@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1a1b27?style=flat-square&logo=gmail&logoColor=ff7a93" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-1f1722?style=flat-square&logo=gmail&logoColor=fb7185" alt="Email" />
+  </a>
+  <a href="https://github.com/rajnandinibaruah26">
+    <img src="https://img.shields.io/badge/GitHub-1f1722?style=flat-square&logo=github&logoColor=f472b6" alt="GitHub" />
   </a>
 </p>
 
-### `whoami.json`
+### `profile.json`
 
 ```json
 {
   "name": "Rajnandini Baruah",
-  "education": "B.Tech in Computer and Communication Engineering",
-  "focus": [
-    "Artificial Intelligence & Machine Learning",
-    "Deep Learning & Neural Networks",
-    "Natural Language Processing",
-    "Computer Vision & Explainable AI",
-    "Data Structures & Algorithms",
-    "Software Engineering & Web Development"
-  ],
-  "currently_working_on": "Explainable Spatio-Temporal CNN-LSTM Framework for Deepfake Video Detection",
-  "tools_of_choice": [
-    "Python",
-    "C++",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "React",
-    "PyTorch",
-    "Scikit-learn",
-    "TensorFlow",
-    "FastAPI",
-    "SQL",
-    "Git & GitHub",
-    "LaTeX"
-  ],
-  "open_to": [
-    "Research Collaborations",
-    "Open-Source Contributions",
-    "AI/ML Internships",
-    "Software Development Opportunities"
-  ]
+  "focus": ["Software Development", "Python & Web Apps", "DSA & AI"],
+  "currently_building": "Interactive web utilities & structured DSA solutions",
+  "open_to": ["Internships", "Project collaborations", "Open-source"]
 }
 ```
 
@@ -65,41 +37,43 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=70a5fd) ![C++](https://img.shields.io/badge/C++-1a1b27?style=flat-square&logo=cplusplus&logoColor=70a5fd) ![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=f7df1e) ![SQL](https://img.shields.io/badge/SQL-1a1b27?style=flat-square&logo=postgresql&logoColor=70a5fd) |
-| **Web Development** | ![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=flat-square&logo=html5&logoColor=e34f26) ![CSS3](https://img.shields.io/badge/CSS3-1a1b27?style=flat-square&logo=css3&logoColor=1572b6) ![React](https://img.shields.io/badge/React-1a1b27?style=flat-square&logo=react&logoColor=61dafb) ![FastAPI](https://img.shields.io/badge/FastAPI-1a1b27?style=flat-square&logo=fastapi&logoColor=38bdae) |
-| **AI & Machine Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=ff7a93) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1a1b27?style=flat-square&logo=tensorflow&logoColor=ff9a3c) ![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-1a1b27?style=flat-square&logo=scikitlearn&logoColor=bf91f3) ![OpenCV](https://img.shields.io/badge/OpenCV-1a1b27?style=flat-square&logo=opencv&logoColor=38bdae) ![NumPy](https://img.shields.io/badge/NumPy-1a1b27?style=flat-square&logo=numpy&logoColor=70a5fd) |
-| **Tools & Documentation** | ![Git](https://img.shields.io/badge/Git-1a1b27?style=flat-square&logo=git&logoColor=ff7a93) ![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=flat-square&logo=github&logoColor=ffffff) ![Docker](https://img.shields.io/badge/Docker-1a1b27?style=flat-square&logo=docker&logoColor=70a5fd) ![Linux](https://img.shields.io/badge/Linux-1a1b27?style=flat-square&logo=linux&logoColor=38bdae) ![LaTeX](https://img.shields.io/badge/LaTeX-1a1b27?style=flat-square&logo=latex&logoColor=bf91f3) |
+| **Languages** | <img src="https://img.shields.io/badge/Python-1f1722?style=flat-square&logo=python&logoColor=f472b6" /> <img src="https://img.shields.io/badge/C++-1f1722?style=flat-square&logo=cplusplus&logoColor=f9a8d4" /> <img src="https://img.shields.io/badge/Java-1f1722?style=flat-square&logo=openjdk&logoColor=fb7185" /> <img src="https://img.shields.io/badge/JavaScript-1f1722?style=flat-square&logo=javascript&logoColor=f472b6" /> |
+| **Frontend** | <img src="https://img.shields.io/badge/HTML5-1f1722?style=flat-square&logo=html5&logoColor=fb7185" /> <img src="https://img.shields.io/badge/CSS3-1f1722?style=flat-square&logo=css3&logoColor=f9a8d4" /> <img src="https://img.shields.io/badge/GitHub_Pages-1f1722?style=flat-square&logo=githubpages&logoColor=f472b6" /> |
+| **Tools** | <img src="https://img.shields.io/badge/Git-1f1722?style=flat-square&logo=git&logoColor=fb7185" /> <img src="https://img.shields.io/badge/VS_Code-1f1722?style=flat-square&logo=visualstudiocode&logoColor=f9a8d4" /> <img src="https://img.shields.io/badge/LaTeX-1f1722?style=flat-square&logo=latex&logoColor=f472b6" /> |
 
 ### Featured Work
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **Deepfake Detection** | Explainable Spatio-Temporal CNN-LSTM framework for deepfake video analysis using FaceForensics++ | Python, CNN, LSTM |
-| **MindWell – Mental Health Detection** | ML-based mental health text classification and prediction system | Python, Scikit-learn, NLP |
-| **AI/ML Projects** | Machine learning models, experiments and algorithm implementations | Python, ML |
+| **[Web Expense Tracker](https://github.com/rajnandinibaruah26/web-expense-tracker)** | Dark-mode browser expense tracker with category charts & CSV export ([Live Demo](https://rajnandinibaruah26.github.io/web-expense-tracker/)) | HTML, CSS, JavaScript |
+| **[Python QR Code Generator](https://github.com/rajnandinibaruah26/qr-code-generator)** | CLI tool generating custom QR codes for URLs, Wi-Fi, vCards & email | Python |
+| **[DSA Practice](https://github.com/rajnandinibaruah26/dsa-practice)** | Topic-wise Data Structures & Algorithms solutions with complexity notes | Python, C++ |
 
-### Coding Activity & Streaks
+### GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=rajnandinibaruah26&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=rajnandinibaruah26&show_icons=true&rank_icon=percentile&bg_color=18131a&title_color=f472b6&icon_color=f9a8d4&text_color=f3e8ff&border_color=4a2545&border_radius=12" alt="GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rajnandinibaruah26&layout=donut&bg_color=18131a&title_color=f472b6&text_color=f3e8ff&border_color=4a2545&border_radius=12" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=rajnandinibaruah26&background=18131a&border=4a2545&stroke=3b1f36&ring=f472b6&fire=fb7185&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=f472b6&sideLabels=f9a8d4&dates=c4b5c9&border_radius=12" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/rajnandinib2?theme=nord&font=Nunito&ext=heatmap" alt="LeetCode Heatmap" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajnandinibaruah26&bg_color=18131a&color=f9a8d4&line=f472b6&point=fff1f2&area=true&area_color=f472b6&hide_border=true" alt="Activity Graph" />
 </p>
 
 ### 3D Contribution Skyline
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" />
+  <img src="./profile-3d-contrib/profile-south-season.svg" alt="3D Contribution Graph" />
 </p>
 
-<!-- Matching Footer Wave -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38bdae,100:70a5fd&height=100&section=footer" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18131a,55:831843,100:f472b6&height=100&section=footer" alt="Footer Banner" />
 </p>
+
+Put my email, LinkedIn, leetcode id and 
 
