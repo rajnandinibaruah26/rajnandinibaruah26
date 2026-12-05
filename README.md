@@ -46,7 +46,7 @@
 | :--- | :--- | :--- |
 | **[Web Expense Tracker](https://github.com/rajnandinibaruah26/web-expense-tracker)** | Dark-mode browser expense tracker with category charts & CSV export ([Live Demo](https://rajnandinibaruah26.github.io/web-expense-tracker/)) | HTML, CSS, JavaScript |
 | **[Python QR Code Generator](https://github.com/rajnandinibaruah26/qr-code-generator)** | CLI tool generating custom QR codes for URLs, Wi-Fi, vCards & email | Python |
-| **[DSA Practice](https://github.com/rajnandinibaruah26/dsa-practice)** | Topic-wise Data Structures & Algorithms solutions with complexity notes | Python, C++ |
+
 
 ### GitHub Analytics
 
