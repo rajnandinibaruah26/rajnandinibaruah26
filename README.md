@@ -60,7 +60,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajnandinibaruah26&bg_color=18131a&color=f9a8d4&line=f472b6&point=fff1f2&area=true&area_color=f472b6&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rajnandinibaruah26&bg_color=18131a&color=f9a8d4&line=f472b6&point=fff1f2&area=true&area_color=f472b6&hide_border=true" alt="Activity Graph" />
 </p>
 
 ### 🍒 Contribution Arcade
