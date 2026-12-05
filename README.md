@@ -63,16 +63,8 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajnandinibaruah26&bg_color=18131a&color=f9a8d4&line=f472b6&point=fff1f2&area=true&area_color=f472b6&hide_border=true" alt="Activity Graph" />
 </p>
 
-### 3D Contribution Skyline
+### 🍒 Contribution Arcade
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-south-season.svg" alt="3D Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/rajnandinibaruah26/rajnandinibaruah26/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph" />
 </p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18131a,55:831843,100:f472b6&height=100&section=footer" alt="Footer Banner" />
-</p>
-
-Put my email, LinkedIn, leetcode id and 
-
