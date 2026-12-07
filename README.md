@@ -28,7 +28,7 @@
   "name": "Rajnandini Baruah",
   "focus": ["Software Development", "Python & Web Apps", "DSA & AI"],
   "currently_building": "Interactive web utilities & structured DSA solutions",
-  "open_to": ["Internships", "Project collaborations", "Open-source"]
+  "open_to": ["Internships", "Project collaborations", "Research Paper"]
 }
 ```
 
