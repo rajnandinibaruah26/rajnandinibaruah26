@@ -44,6 +44,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**Sign Language Translator**](https://github.com/rajnandinibaruah26/sign-language-translator) | Real-time webcam A–Z fingerspelling translator with 21-point hand landmark tracking & offline TTS | Python, OpenCV, MediaPipe, scikit-learn |
 | [Hybrid SQL + Document Assistant](https://github.com/rajnandinibaruah26/hybrid-sql-rag) | Agentic RAG & Text-to-SQL policy auditor with hybrid vector search & `sqlglot` AST security | Python, FastAPI, LangGraph, PostgreSQL, pgvector |
 | **[Web Expense Tracker](https://github.com/rajnandinibaruah26/web-expense-tracker)** | Dark-mode browser expense tracker with category charts & CSV export ([Live Demo](https://rajnandinibaruah26.github.io/web-expense-tracker/)) | HTML, CSS, JavaScript |
 | **[Python QR Code Generator](https://github.com/rajnandinibaruah26/qr-code-generator)** | CLI tool generating custom QR codes for URLs, Wi-Fi, vCards & email | Python |
