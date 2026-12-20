@@ -46,6 +46,7 @@
 | :--- | :--- | :--- |
 | [**Sign Language Translator**](https://github.com/rajnandinibaruah26/sign-language-translator) | Real-time webcam A–Z fingerspelling translator with 21-point hand landmark tracking & offline TTS | Python, OpenCV, MediaPipe, scikit-learn |
 | [Hybrid SQL + Document Assistant](https://github.com/rajnandinibaruah26/hybrid-sql-rag) | Agentic RAG & Text-to-SQL policy auditor with hybrid vector search & `sqlglot` AST security | Python, FastAPI, LangGraph, PostgreSQL, pgvector |
+| [AI GitHub README Generator](https://github.com/rajnandinibaruah26/github-readme-generator) | Flask web app generating custom `README.md` files via Gemini API & GitHub OAuth with MD/HTML/TXT/PDF export | Python, Flask, Gemini API, GitHub OAuth, HTML/CSS/JS |
 | **[Web Expense Tracker](https://github.com/rajnandinibaruah26/web-expense-tracker)** | Dark-mode browser expense tracker with category charts & CSV export ([Live Demo](https://rajnandinibaruah26.github.io/web-expense-tracker/)) | HTML, CSS, JavaScript |
 | **[Python QR Code Generator](https://github.com/rajnandinibaruah26/qr-code-generator)** | CLI tool generating custom QR codes for URLs, Wi-Fi, vCards & email | Python |
 
